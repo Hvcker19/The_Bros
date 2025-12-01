@@ -1,0 +1,319 @@
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #2b2d42, #8d99ae);
+      color: white;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* Main Page Styles */
+    #main-page {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+    }
+
+    .main-title {
+      font-size: 48px;
+      margin-bottom: 30px;
+      text-shadow: 0 0 10px rgba(255,255,255,0.3);
+      letter-spacing: 3px;
+    }
+
+    .group-picture {
+      width: 41%;
+      max-width: 271px;
+      border-radius: 20px;
+      margin-bottom: 40px;
+      box-shadow: 0 0 30px rgba(255,255,255,0.5);
+      transition: 0.4s;
+      cursor: pointer;
+    }
+
+    .group-picture:hover {
+      transform: scale(1.03);
+      box-shadow: 0 0 40px rgba(255,255,255,0.8);
+    }
+
+    .subtitle {
+      font-size: 16px;
+      margin-bottom: 30px;
+      opacity: 0.9;
+    }
+
+    .names-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      width: 100%;
+      max-width: 900px;
+    }
+
+    .name {
+      display: block;
+      font-size: 20px;
+      color: #edf2f4;
+      padding: 15px 25px;
+      border-radius: 50px;
+      background: rgba(255,255,255,0.1);
+      transition: 0.4s;
+      cursor: pointer;
+      border: 2px solid transparent;
+      font-weight: 600;
+    }
+
+    .name:hover {
+      transform: scale(1.08);
+      background: rgba(255,255,255,0.25);
+      border: 2px solid #fff;
+      letter-spacing: 1px;
+      box-shadow: 0 0 15px rgba(255,255,255,0.6);
+    }
+
+    /* Profile Page Styles */
+    .profile {
+      display: none;
+      animation: fadeIn 0.6s ease-in-out;
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+
+    .profile-container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: rgba(255,255,255,0.05);
+      border-radius: 20px;
+      padding: 40px;
+      backdrop-filter: blur(10px);
+    }
+
+    .profile-header {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      margin-bottom: 40px;
+      align-items: start;
+    }
+
+    .profile-img-container {
+      text-align: center;
+    }
+
+    .profile img {
+      width: 100%;
+      max-width: 350px;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(255,255,255,0.4);
+      transition: 0.4s;
+      margin-bottom: 20px;
+    }
+
+    .profile img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 30px rgba(255,255,255,0.7);
+    }
+
+    .profile-name {
+      font-size: 36px;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+
+    .profile-info {
+      text-align: left;
+    }
+
+    .info-section {
+      margin-bottom: 25px;
+    }
+
+    .info-label {
+      font-size: 14px;
+      opacity: 0.7;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .info-content {
+      font-size: 18px;
+      background: rgba(255,255,255,0.08);
+      padding: 12px 15px;
+      border-radius: 8px;
+      border: 1px solid rgba(255,255,255,0.2);
+      transition: 0.3s;
+      word-break: break-word;
+      min-height: 45px;
+      display: flex;
+      align-items: center;
+    }
+
+    .info-content:hover {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.4);
+    }
+
+    .edit-btn, .save-btn, .cancel-btn {
+      padding: 10px 20px;
+      background: rgba(255,255,255,0.2);
+      color: white;
+      border: 2px solid white;
+      border-radius: 50px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: 0.3s;
+      font-weight: 600;
+      margin-right: 10px;
+      margin-top: 20px;
+    }
+
+    .edit-btn:hover, .save-btn:hover {
+      background: rgba(255,255,255,0.35);
+      letter-spacing: 1px;
+      box-shadow: 0 0 15px rgba(255,255,255,0.6);
+    }
+
+    .cancel-btn:hover {
+      background: rgba(255,150,150,0.3);
+    }
+
+    .save-notice {
+      color: #90EE90;
+      font-size: 12px;
+      margin-top: 10px;
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+
+    .save-notice.show {
+      opacity: 1;
+    }
+
+    .game-profiles {
+      margin-top: 30px;
+      padding-top: 30px;
+      border-top: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .game-profiles h3 {
+      margin-bottom: 20px;
+      font-size: 20px;
+    }
+
+    .game-items {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 20px;
+    }
+
+    .game-item {
+      text-align: center;
+    }
+
+    .game-pic {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 10px;
+      box-shadow: 0 0 15px rgba(255,255,255,0.3);
+      transition: 0.3s;
+    }
+
+    .game-pic:hover {
+      transform: scale(1.08);
+      box-shadow: 0 0 25px rgba(255,255,255,0.6);
+    }
+
+    .game-name {
+      font-size: 14px;
+      opacity: 0.9;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 12px 25px;
+      color: white;
+      text-decoration: none;
+      border: 2px solid white;
+      border-radius: 50px;
+      transition: 0.3s;
+      cursor: pointer;
+      font-weight: 600;
+      background: transparent;
+    }
+
+    .back-btn:hover {
+      letter-spacing: 1px;
+      background: rgba(255,255,255,0.2);
+      box-shadow: 0 0 15px rgba(255,255,255,0.7);
+    }
+
+    .edit-input {
+      width: 100%;
+      padding: 10px 12px;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 8px;
+      color: white;
+      font-family: "Poppins", sans-serif;
+      font-size: 16px;
+    }
+
+    .edit-input::placeholder {
+      color: rgba(255,255,255,0.5);
+    }
+
+    .edit-input:focus {
+      outline: none;
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.5);
+    }
+
+    textarea.edit-input {
+      resize: vertical;
+      min-height: 80px;
+      font-family: "Poppins", sans-serif;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px);}
+      to { opacity:1; transform: translateY(0);}
+    }
+
+    @media (max-width: 768px) {
+      .profile-header {
+        grid-template-columns: 1fr;
+      }
+
+      .main-title {
+        font-size: 36px;
+      }
+
+      .profile-name {
+        font-size: 28px;
+      }
+
+      .profile-container {
+        padding: 20px;
+      }
+    }

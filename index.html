@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Bro's</title>
+  <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Main Page -->
+    <div id="main-page">
+      <h1 class="main-title">THE BRO'S</h1>
+      <img src="./image/THE BRO'S.jpg" alt="The Bro's Group Picture" class="group-picture">
+      <p class="subtitle">Click a name to view their profile</p>
+      <div class="names-grid">
+        <span class="name" onclick="showProfile('jethro')">Jethro</span>
+        <span class="name" onclick="showProfile('weljun')">Weljun</span>
+        <span class="name" onclick="showProfile('yvan')">Yvan</span>
+        <span class="name" onclick="showProfile('bonn')">Bonn Rafael</span>
+        <span class="name" onclick="showProfile('rony')">Rony</span>
+        <span class="name" onclick="showProfile('elvin')">Elvin Patotoya</span>
+      </div>
+    </div>
+
+    <!-- Profile Pages -->
+    <div class="profile" id="jethro">
+      <div class="profile-container">
+        <div class="profile-header">
+          <div class="profile-img-container">
+            <img src="./image/Delweg.jpg" alt="Jethro">
+            <div class="profile-name">Jethro</div>
+          </div>
+          <div class="profile-info">
+            <div class="info-section">
+              <span class="info-label">Full Name</span>
+              <div class="info-content" id="jethro-fullname">Jethro Delweg</div>
+            </div>
+            <div class="info-section">
+              <span class="info-label">Age</span>
+              <div class="info-content" id="jethro-age">--</div>
+            </div>
+            <div class="info-section">
+              <span class="info-label">Contact</span>
+              <div class="info-content" id="jethro-contact">--</div>
+            </div>
+            <div class="info-section">
+              <span class="info-label">Bio</span>
+              <div class="info-content" id="jethro-bio">Add your bio here...</div>
+            </div>
+            <button class="edit-btn" onclick="toggleEdit('jethro', event)">✎ Edit Profile</button>
+            <div class="save-notice" id="jethro-notice">✓ Saved!</div>
+          </div>
+        </div>
+        <div class="game-profiles">
+          <h3>Clash Of Clans Base</h3>
+          <div class="game-items">
+            <div class="game-item">
+              <img src="./image/jethro-game1.jpg" alt="Game Profile 1" class="game-pic">
+              <div class="game-name">In-Game Profile</div>
+            </div>
+          </div>
+        </div>
+        <div style="text-align: center;">
+          <button class="back-btn" onclick="backToMain()">⟵ Back to Team</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="profile" id="weljun">
+      <div class="profile-container">
+        <div class="profile-header">
+          <div class="profile-img-container">
+            <img src="./image/Weljun.jpg" alt="Weljun">
+            <div class="profile-name">Weljun</div>
+          </div>
+          <div class="profile-info">
+            <div class="info-section">
+              <span class="info-label">Full Name</span>
+              <div class="info-content" id="weljun-fullname">Weljun</div>
+            </div>
+            <div class="info-section">
+              <span class="info-label">Age</span>
+              <div class="info-content" id="weljun-age">--</div>
+            </div>
+            <div class="info-section">
+              <span class="info-label">Contact</span>
+              <div class="info-content" id="weljun-contact">--</div>
+            </div>
+            <div class="info-section">
+              <span class="info-label">Bio</span>
+              <div class="info-content" id="weljun-bio">Add your bio here...</div>
+            </div>
+            <button class="edit-btn" onclick="toggleEdit('weljun', event)">✎ Edit Profile</button>
+            <div class="save-notice" id="weljun-notice">✓ Saved!</div>
+          </div>
+        </div>
+        <div class="game-profiles">
+          <h3>Clash Of Clans Base</h3>
+          <div class="game-items">
+            <div class="game-item">
+              <img src="./image/weljun-game1.jpg" alt="Game Profile 1" class="game-pic">
+              <div class="game-name">In-Game Profile</div>
+            </div>
+          </div>
+        </div>
+        <div style="text-align: center;">
+          <button class="back-btn" onclick="backToMain()">⟵ Back to Team</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="profile" id="yvan">
+      <div class="profile-container">
+        <div class="profile-header">
+          <div class="profile-img-container">
+            <img src="./image/Yvan.jpg" alt="Yvan">
+            <div class="profile-name">Yvan</div>
+          </div>
+          <div class="profile-info">
+            <div class="info-section">
+              <span class="info-label">Full Name</span>
+              <div class="info-content" id="yvan-fullname">Yvan</div>
+            </div>
+            <div class="info-section">
+              <span class="info-label">Age</span>
+              <div class="info-content" id="yvan-age">--</div>
+            </div>
+            <div class="info-section">
+              <span class="info-label">Contact</span>
+              <div class="info-content" id="yvan-contact">--</div>
+            </div>
+            <div class="info-section">
+              <span class="info-label">Bio</span>
+              <div class="info-content" id="yvan-bio">Add your bio here...</div>
+            </div>
+            <button class="edit-btn" onclick="toggleEdit('yvan', event)">✎ Edit Profile</button>
+            <div class="save-notice" id="yvan-notice">✓ Saved!</div>
+          </div>
+        </div>
+        <div class="game-profiles">
+          <h3>Clash Of Clans Base</h3>
+          <div class="game-items">
+            <div class="game-item">
+              <img src="./image/COC YVAN.jpg" alt="Game Profile 1" class="game-pic">
+              <div class="game-name">In-Game Profile</div>
+            </div>
+          </div>
+        </div>
+        <div style="text-align: center;">
+          <button class="back-btn" onclick="backToMain()">⟵ Back to Team</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="profile" id="bonn">
+      <div class="profile-container">
+        <div class="profile-header">
+          <div class="profile-img-container">
+            <img src="./image/Enila.jpg" alt="Bonn Rafael">
+            <div class="profile-name">Bonn Rafael</div>
+          </div>
+          <div class="profile-info">
+            <div class="info-section">
+              <span class="info-label">Full Name</span>
+              <div class="info-content" id="bonn-fullname">Bonn Rafael</div>
+            </div>
+            <div class="info-section">
+              <span class="info-label">Age</span>
+              <div class="info-content" id="bonn-age">--</div>
+            </div>
+            <div class="info-section">
+              <span class="info-label">Contact</span>
+              <div class="info-content" id="bonn-contact">--</div>
+            </div>
+            <div class="info-section">
+              <span class="info-label">Bio</span>
+              <div class="info-content" id="bonn-bio">Add your bio here...</div>
+            </div>
+            <button class="edit-btn" onclick="toggleEdit('bonn', event)">✎ Edit Profile</button>
+            <div class="save-notice" id="bonn-notice">✓ Saved!</div>
+          </div>
+        </div>
+        <div class="game-profiles">
+          <h3>Clash Of Clans Base</h3>
+          <div class="game-items">
+            <div class="game-item">
+              <img src="./image/bonn-game1.jpg" alt="Game Profile 1" class="game-pic">
+              <div class="game-name">In-Game Profile</div>
+            </div>
+          </div>
+        </div>
+        <div style="text-align: center;">
+          <button class="back-btn" onclick="backToMain()">⟵ Back to Team</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="profile" id="rony">
+      <div class="profile-container">
+        <div class="profile-header">
+          <div class="profile-img-container">
+            <img src="./image/Rony.jpg" alt="Rony">
+            <div class="profile-name">Rony</div>
+          </div>
+          <div class="profile-info">
+            <div class="info-section">
+              <span class="info-label">Full Name</span>
+              <div class="info-content" id="rony-fullname">Rony</div>
+            </div>
+            <div class="info-section">
+              <span class="info-label">Age</span>
+              <div class="info-content" id="rony-age">--</div>
+            </div>
+            <div class="info-section">
+              <span class="info-label">Contact</span>
+              <div class="info-content" id="rony-contact">--</div>
+            </div>
+            <div class="info-section">
+              <span class="info-label">Bio</span>
+              <div class="info-content" id="rony-bio">Add your bio here...</div>
+            </div>
+            <button class="edit-btn" onclick="toggleEdit('rony', event)">✎ Edit Profile</button>
+            <div class="save-notice" id="rony-notice">✓ Saved!</div>
+          </div>
+        </div>
+        <div class="game-profiles">
+          <h3>Clash Of Clans Base</h3>
+          <div class="game-items">
+            <div class="game-item">
+              <img src="./image/COC RONY.jpg" alt="Game Profile 1" class="game-pic">
+              <div class="game-name">In-Game Profile</div>
+            </div>
+          </div>
+        </div>
+        <div style="text-align: center;">
+          <button class="back-btn" onclick="backToMain()">⟵ Back to Team</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="profile" id="elvin">
+      <div class="profile-container">
+        <div class="profile-header">
+          <div class="profile-img-container">
+            <img src="./image/Elvin.jpg" alt="Elvin Patotoya">
+            <div class="profile-name">Elvin Patotoya</div>
+          </div>
+          <div class="profile-info">
+            <div class="info-section">
+              <span class="info-label">Full Name</span>
+              <div class="info-content" id="elvin-fullname">Elvin Patotoya</div>
+            </div>
+            <div class="info-section">
+              <span class="info-label">Age</span>
+              <div class="info-content" id="elvin-age">--</div>
+            </div>
+            <div class="info-section">
+              <span class="info-label">Contact</span>
+              <div class="info-content" id="elvin-contact">--</div>
+            </div>
+            <div class="info-section">
+              <span class="info-label">Bio</span>
+              <div class="info-content" id="elvin-bio">Add your bio here...</div>
+            </div>
+            <button class="edit-btn" onclick="toggleEdit('elvin', event)">✎ Edit Profile</button>
+            <div class="save-notice" id="elvin-notice">✓ Saved!</div>
+          </div>
+        </div>
+        <div class="game-profiles">
+          <h3>Clash Of Clans Base</h3>
+          <div class="game-items">
+            <div class="game-item">
+              <img src="./image/elvin-game1.jpg" alt="Game Profile 1" class="game-pic">
+              <div class="game-name">In-Game Profile</div>
+            </div>
+          </div>
+        </div>
+        <div style="text-align: center;">
+          <button class="back-btn" onclick="backToMain()">⟵ Back to Team</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="./JS/script.js"></script>
+</body>
+</html>
